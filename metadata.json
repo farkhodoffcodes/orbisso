@@ -1,0 +1,8 @@
+{
+  "name": "Orriso - AI Creative Studio",
+  "description": "A next-generation AI creative workspace featuring intelligent agents, image generation, and advanced design tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
